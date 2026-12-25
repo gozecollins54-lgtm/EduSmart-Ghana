@@ -1,0 +1,124 @@
+{ margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f7fb; color: #222; line-height: 1.6; }
+header { background: #073b74; color: white; padding: 25px 15px; text-align: center; }
+header h1 { font-size: 30px; margin-bottom: 5px; }
+header p { color: #dbeafe; }
+nav { margin-top: 20px; }
+nav a { color: white; text-decoration: none; margin: 8px; font-weight: bold; }
+.hero { background: linear-gradient(135deg, #0755a5, #00a6a6); color: white; text-align: center; padding: 75px 20px; }
+.hero h2 { font-size: 32px; margin-bottom: 15px; }
+.hero p { margin-bottom: 25px; }
+button { background: #ffb703; color: #073b74; border: none; padding: 14px 30px; border-radius: 8px; font-size: 16px; font-weight: bold; }
+#services { padding: 45px 20px; text-align: center; }
+#services h2 { color: #073b74; margin-bottom: 25px; }
+.service { background: white; margin: 15px auto; padding: 25px; max-width: 500px; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+.service h3 { color: #0755a5; margin-bottom: 10px; }
+footer { background: #073b74; color: white; text-align: center; padding: 20px; margin-top: 30px; }/* AI MATHEMATICS TUTOR */
+
+.math-tutor {
+    background: #f4f8ff;
+    padding: 40px 20px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.math-tutor h2 {
+    color: #0756a3;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.math-tutor p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.math-tutor label {
+    display: block;
+    text-align: left;
+    margin: 20px 0 8px;
+    font-weight: bold;
+}
+
+.math-tutor select,
+.math-tutor textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.math-tutor textarea {
+    resize: vertical;
+}
+
+.math-tutor button {
+    background: #0756a3;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.math-tutor button:hover {
+    background: #043d75;
+}
+
+#answer {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    text-align: left;
+    min-height: 40px;
+    border: 1px solid #ddd;
+}
+/* EDU SMART LEARNING MODES */
+
+.learning-modes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.learning-modes button {
+    flex: 1;
+    min-width: 140px;
+    padding: 14px;
+    background: #0756a3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.learning-modes button:hover {
+    background: #043d75;
+}
+
+#mode-message {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+#lesson-planner { background: #ffffff; padding: 20px; margin: 25px 10px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+#lesson-planner h2 { color: #14532d; text-align: center; }
+#lesson-planner p { text-align: center; color: #555; }
+#lesson-planner label { display: block; margin-top: 15px; font-weight: bold; }
+#lesson-planner input { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+#lesson-planner button { width: 100%; padding: 13px; margin-top: 20px; background: #14532d; color: white; border: none; border-radius: 6px; font-size: 16px; }
+#lesson-result { margin-top: 20px; line-height: 1.6; }

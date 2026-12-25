@@ -1,0 +1,159 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSmart Ghana | Empowering Teachers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>EduSmart Ghana</h1>
+        <p>Empowering Teachers. Inspiring Learners.</p>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to EduSmart Ghana</h2>
+        <p>Your trusted educational technology platform.</p>
+        <button onclick="alert('Welcome to EduSmart Ghana!')">
+            Get Started
+        </button>
+    </section>
+
+    <6 id="services">
+        <h2>Our Services</h2>
+
+        <div class="service">
+            <h3>AI Mathematics Tutor</h3>
+            <p>Learn mathematics with intelligent assistance.</p>
+        </div>
+
+        <div class="service">
+            <h3>Lesson Plan Generator</h3>
+            <p>Create professional lesson plans with ease.</p>
+        </div>
+
+        <div class="service">
+            
+
+   <!-- AI MATHEMATICS TUTOR -->
+<section id="math-tutor" class="math-tutor">
+
+    <h2>AI Mathematics Tutor</h2>
+
+    <p>
+        Welcome to your personal Mathematics Tutor.
+        Ask any mathematics question and learn step by step.
+    </p>
+  <div class="learning-modes">
+
+    <button onclick="showMode('ask')">
+        Ask a Question
+    </button>
+
+    <button onclick="showMode('practice')">
+        Practice Mathematics
+    </button>
+
+    <button onclick="showMode('test')">
+        Test My Knowledge
+    </button>
+
+</div>
+
+<div id="mode-message">
+    Choose a learning mode to get started.
+</div>
+
+    <label for="level">Select Your Educational Level:</label>
+
+    <select id="level">
+        <option value="">Choose your level</option>
+        <option>Primary</option>
+        <option>JHS</option>
+        <option>SHS</option>
+        <option>College of Education</option>
+        <option>University</option>
+    </select>
+
+    <label for="math-question">Enter Your Mathematics Question:</label>
+
+    <textarea
+        id="math-question"
+        placeholder="Example: Solve 2x + 5 = 15"
+        rows="5">
+    </textarea>
+  <br><br>
+
+<h3>EduSmart Snap & Solve</h3>
+
+<button onclick="document.getElementById('camera-input').click()">
+    📷 Take a Picture
+</button>
+
+<button onclick="document.getElementById('gallery-input').click()">
+    🖼️ Upload from Gallery
+</button>
+
+<input
+    type="file"
+    id="camera-input"
+    accept="image/*"
+    capture="environment"
+    onchange="previewQuestionImage(event)"
+    hidden
+>
+
+<input
+    type="file"
+    id="gallery-input"
+    accept="image/*"
+    onchange="previewQuestionImage(event)"
+    hidden
+>
+
+<div id="image-preview"></div>
+
+<div id="image-preview"></div>
+
+    <button id="solve-btn" onclick="solveMath()">
+        Solve My Question
+    </button>
+
+    <div id="answer">
+        Your solution will appear here.
+    </div>
+
+</section> <footer>
+        <p>&copy; 2026 EduSmart Ghana. All rights reserved.</p>
+    </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+   <script src="script.js"></script>
+<label>Subject</label>
+<input type="text" id="subject" placeholder="e.g. Mathematics">
+
+<label>Class / Level</label>
+<input type="text" id="class-level" placeholder="e.g. Basic 4">
+
+<label>Topic</label>
+<input type="text" id="topic" placeholder="Enter lesson topic">
+
+<label>Duration</label>
+<input type="text" id="duration" placeholder="e.g. 40 minutes">
+
+<button onclick="generateLessonPlan()">Generate Lesson Plan</button>
+
+<div id="lesson-result"></div>
+          <button onclick="downloadLessonPlanPDF()">
+    Download Lesson Plan as PDF
+</button>
+</body>
+</html>
